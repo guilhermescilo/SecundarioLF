@@ -1,0 +1,9 @@
+pandas
+undetected-chromedriver
+beautifulsoup4
+openpyxl
+lxml
+requests
+workalendar
+setuptools
+matplotlib
